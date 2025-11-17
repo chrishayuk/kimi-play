@@ -1,0 +1,16 @@
+Rank,Name,Region,Milk_Type,Texture_Category,Annual_Production_Tons,Price_EUR_kg,PDO_Status,Ripening_Period,Key_Characteristics
+1,Camembert de Normandie,Normandy,Cow,Soft,10200,15,PDO (1983),3-5 weeks,Creamy with white bloomy rind; earthy mushroom flavors
+2,Comté,Franche-Comté,Cow,Hard,65000,22,PDO (1952),4-24 months,Nutty fruity complex; largest AOC production; crystalline texture
+3,Brie de Meaux,Île-de-France,Cow,Soft,6500,18,PDO (1980),6-8 weeks,'King of Cheeses'; rich buttery with mushroom notes
+4,Brie de Melun,Île-de-France,Cow,Soft,450,20,PDO (1980),8-10 weeks,Stronger flavor than Brie de Meaux; robust and saltier
+5,Roquefort,Aveyron (Occitanie),Sheep,Semi-hard,19000,35,PDO (1925),3-5 months,World's oldest cheese (77 AD); sharp tangy with blue-green veins
+6,Reblochon,Haute-Savoie (French Alps),Cow,Soft,16000,20,PDO (1958),4-5 weeks,Creamy with nutty aftertaste; used in tartiflette
+7,Morbier,Franche-Comté,Cow,Semi-hard,5200,18,PDO (2000),2-3 months,Distinctive black ash line; morning/evening milk; fruity notes
+8,Munster (Munster-Géromé),Alsace-Lorraine/Vosges,Cow,Soft,8000,16,PDO (1969),2-3 months,Strong aroma and spicy flavor; smooth buttery texture
+9,Époisses de Bourgogne,Burgundy,Cow,Soft,1200,28,PDO (1991),6-8 weeks,Extremely pungent; washed with marc de Bourgogne brandy
+10,Ossau-Iraty,Basque Country/Béarn (Pyrénées),Sheep,Hard,5500,24,PDO (1980),3-6 months,Nutty sweet flavor from Pyrenees mountain pastures
+11,Saint-Nectaire,Auvergne,Cow,Semi-hard,6500,17,PDO (1955),4-8 weeks,Aromas of hay and mushrooms; creamy texture
+12,Pélardon,Cévennes (Occitanie),Goat,Soft,850,19,PDO (2000),2-3 weeks,Small round goat cheese; subtle nutty flavor
+13,Chèvre (Various AOC),Multiple (Poitou-Charentes Loire Valley Provence),Goat,Soft,25000,15,Multiple PDO,1 week to 3 months,Includes Crottin de Chavignol Valençay Picodon; diverse styles; tangy
+14,Cîteaux,Burgundy,Cow,Semi-hard,300,22,Non-AOC (Monastic),4-6 weeks,Cistercian monks; washed rind with fruity aroma
+15,Bleu d'Auvergne,Auvergne,Cow,Semi-hard,7500,15,PDO (1975),2-3 months,Milder than Roquefort; spicy and salty with blue-green veins

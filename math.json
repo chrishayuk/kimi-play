@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "math": {
+      "command": "uv",
+      "args": ["--directory", "/Users/christopherhay/chris-source/chuk-mcp-math-server", "run", "chuk-mcp-math-server", "--transport", "stdio"]
+    }
+  }
+}

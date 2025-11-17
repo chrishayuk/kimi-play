@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "powerpoint": {
+      "command": "uv",
+      "args": ["--directory", "/Users/christopherhay/chris-source/chuk-ai/mcp-servers/chuk-mcp-pptx", "run", "chuk-mcp-pptx", "stdio"]
+    }
+  }
+}
